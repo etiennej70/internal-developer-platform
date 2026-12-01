@@ -53,3 +53,4 @@ Envers
 untrusted
 Keycloak
 depends_on
+Graphify
